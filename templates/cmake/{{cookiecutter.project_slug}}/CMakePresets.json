@@ -1,8 +1,8 @@
 {
-  "version": 6,
+  "version": 2,
   "cmakeMinimumRequired": {
     "major": 3,
-    "minor": 25,
+    "minor": 20,
     "patch": 0
   },
   "configurePresets": [
@@ -14,12 +14,6 @@
       "binaryDir": "${sourceDir}/build",
       "cacheVariables": {
         "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
-        {%- if cookiecutter.use_vcpkg == "yes" %},
-        "CMAKE_TOOLCHAIN_FILE": {
-          "type": "FILEPATH",
-          "value": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
-        }
-        {%- endif %}
       }
     }
   ],
@@ -43,35 +37,4 @@
       "configuration": "Release"
     }
   ]
-  {%- if cookiecutter.add_testing == "yes" %},
-  "testPresets": [
-    {
-      "name": "debug",
-      "displayName": "Test Debug",
-      "configurePreset": "default",
-      "configuration": "Debug",
-      "output": {
-        "outputOnFailure": true
-      }
-    },
-    {
-      "name": "relwithdebinfo",
-      "displayName": "Test RelWithDebInfo",
-      "configurePreset": "default",
-      "configuration": "RelWithDebInfo",
-      "output": {
-        "outputOnFailure": true
-      }
-    },
-    {
-      "name": "release",
-      "displayName": "Test Release",
-      "configurePreset": "default",
-      "configuration": "Release",
-      "output": {
-        "outputOnFailure": true
-      }
-    }
-  ]
-  {%- endif %}
 }

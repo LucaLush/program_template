@@ -4,7 +4,7 @@ A modern C++ {{ cookiecutter.project_type.lower() }} project.
 
 ## Requirements
 
-* CMake >= {{ cookiecutter.cmake_minimum_version }} (>= 3.17 for the `Ninja Multi-Config` generator, >= 3.25 when using `CMakePresets.json`)
+* CMake >= {{ cookiecutter.cmake_minimum_version }} (CMakePresets.json requires >= 3.20)
 * [Ninja](https://ninja-build.org/) (the presets use the `Ninja Multi-Config` generator)
 * C++ compiler supporting C++{{ cookiecutter.cpp_standard }}
 {%- if cookiecutter.use_vcpkg == "yes" %}
@@ -117,4 +117,3 @@ Ensure you add the library's installation prefix to the downstream project's `CM
 cmake -B build -S . -DCMAKE_PREFIX_PATH=/path/to/install/directory
 ```
 {%- endif %}
-

@@ -44,7 +44,7 @@ During instantiation, Cookiecutter will prompt you for the following configurati
 |---|---|---|---|
 | `project_name` | Human-readable name of your project | `My Awesome Project` | Any text |
 | `project_slug` | Code-safe project identifier (automatically generated) | `my_awesome_project` | lowercase_with_underscores |
-| `cmake_minimum_version` | Minimum required CMake version | `3.20` | e.g. `3.15`, `3.22` |
+| `cmake_minimum_version` | Minimum required CMake version | `3.20` | `3.20` or later (CMakePresets.json requires >= `3.20`) |
 | `cpp_standard` | C++ standard version to target | `17` | `11`, `14`, `17`, `20`, `23` |
 | `project_type` | Build output target type | `Executable` | `Executable`, `Library` |
 | `use_vcpkg` | Enable vcpkg package manager in manifest mode | `yes` | `yes`, `no` |
@@ -130,4 +130,3 @@ To add a new template, create a folder under `templates/` with your template nam
 1. `cookiecutter.json`
 2. The template project folder (e.g. `{{cookiecutter.project_slug}}/`)
 3. Optional `hooks/` folder for pre/post-generation scripts.
-
