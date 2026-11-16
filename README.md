@@ -20,7 +20,7 @@ pip install cookiecutter
 
 ### 1. CMake C++ Project Template
 
-A modern CMake-based C++ template featuring target-based configuration, vcpkg dependency management, Doxygen integration, unit testing, and `Ninja Multi-Config` CMake presets (configure once, build Debug / RelWithDebInfo / Release).
+A modern CMake-based C++ template featuring target-based configuration, vcpkg dependency management, Doxygen integration, unit testing, and selectable single- or multi-configuration CMake presets.
 
 #### Instantiation
 
@@ -45,6 +45,7 @@ During instantiation, Cookiecutter will prompt you for the following configurati
 | `project_name` | Human-readable name of your project | `My Awesome Project` | Any text |
 | `project_slug` | Code-safe project identifier (automatically generated) | `my_awesome_project` | lowercase_with_underscores |
 | `cmake_minimum_version` | Minimum required CMake version | `3.20` | `3.20` or later (CMakePresets.json requires >= `3.20`) |
+| `cmake_preset_type` | Preset configuration and generator | `Multi-Config (Ninja Multi-Config)` | Multi-Config, Single-Config (Ninja), Single-Config (Unix Makefiles) |
 | `cpp_standard` | C++ standard version to target | `17` | `11`, `14`, `17`, `20`, `23` |
 | `project_type` | Build output target type | `Executable` | `Executable`, `Library` |
 | `use_vcpkg` | Enable vcpkg package manager in manifest mode | `yes` | `yes`, `no` |

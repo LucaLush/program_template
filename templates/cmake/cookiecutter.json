@@ -2,6 +2,11 @@
   "project_name": "My Awesome Project",
   "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_').replace('-', '_') }}",
   "cmake_minimum_version": "3.20",
+  "cmake_preset_type": [
+    "Multi-Config (Ninja Multi-Config)",
+    "Single-Config (Ninja)",
+    "Single-Config (Unix Makefiles)"
+  ],
   "cpp_standard": ["17", "11", "14", "20", "23"],
   "project_type": ["Executable", "Library"],
   "use_vcpkg": ["yes", "no"],
